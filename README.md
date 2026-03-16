@@ -50,22 +50,4 @@ O programa é dividido em classes: `Main` (para cadastro inicial), `OperacoesSer
 
 ## Exemplo de Execução
 
-=== Cadastro ===
-Quantas pessoas vão ser cadastradas? 2
-Nome do proprietario: João
-Numero da Conta: 123
-Saldo: 100.0
-Nome do proprietario: Maria
-Numero da Conta: 456
-Saldo: 200.0
-
-Qual das contas vc quer operar? 123
-=== Menu ===
-[1] Depositar
-[2] Sacar
-[3] Consultar saldo
-[4] Listar contas
-[5] Sair do sistema
-Escolha uma opção: 1
-Valor a depositar: 50
-Depósito feito com sucesso. Novo saldo: 150.0
+<img width="608" height="628" alt="Captura de tela 2026-03-16 194020" src="https://github.com/user-attachments/assets/8a61126f-1a43-43f6-aa69-e3540178ff45" /><img width="546" height="601" alt="Captura de tela 2026-03-16 194033" src="https://github.com/user-attachments/assets/17a6b002-63bd-4d6d-bf77-95487ad2014f" />
